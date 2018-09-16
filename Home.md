@@ -2,5 +2,5 @@
 * Commands
 * Variables and Logic Statements
 * Loops
-* [Object-Oriented Programming](object-oriented-programming)
+* [Object-Oriented Programming](Object-Oriented-Programming-Tutorial)
 
